@@ -1,5 +1,8 @@
 # DeepSeek Harness
 
+![DeepSeek Harness · Project House](assets/project-house-hero.webp)
+
+
 English | [中文](README.zh.md)
 
 DeepSeek Harness (`dsh`) is an open-source agent harness developed by [DeepSeek AI](https://deepseek.com).
