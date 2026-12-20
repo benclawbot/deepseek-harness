@@ -1,6 +1,6 @@
 # DeepSeek Harness
 
-![DeepSeek Harness · Project House](assets/project-house-hero.webp)
+![DeepSeek Harness · Project House](assets/project-house-ai-cover.webp)
 
 
 English | [中文](README.zh.md)
