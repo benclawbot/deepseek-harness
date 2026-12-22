@@ -39,3 +39,15 @@ updates:
     labels:
       - "kind/dependency"
       - "area/infra"
+
+  - package-ecosystem: "pip"
+    directory: "/python/sdk-runtime"
+    schedule:
+      interval: "cron"
+      cronjob: "0 4 * * *"
+      timezone: "Asia/Shanghai"
+    cooldown:
+      default-days: 30
+    labels:
+      - "kind/dependency"
+      - "area/infra"
